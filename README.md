@@ -1,6 +1,6 @@
 # C++ Learning Projects 💻
 
-Small C++ projects by Abdurazak Mohamad, an Informatica student learning C++ from the beginning, one small project at a time.
+Small C++ projects by Aman Brown, an Informatica student learning C++ from the beginning, one small project at a time.
 
 ## Projects
 
